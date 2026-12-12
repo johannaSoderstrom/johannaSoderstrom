@@ -19,6 +19,8 @@ Department of Government, Uppsala University
 - [Google Scholar](https://scholar.google.com/citations?user=lIR55wsAAAAJ&hl=en&oi=ao)
 - [Academia.edu](https://uppsala.academia.edu/JohannaS%C3%B6derstr%C3%B6m)
 - [ResearchGate](https://www.researchgate.net/profile/Johanna_Soederstroem)
+- [figshare](https://figshare.com/authors/Johanna_S_derstr_m/17431509)
+- GitHub: [johannaSoderstrom](https://github.com/johannaSoderstrom)
 - [Uppsala University staff page](https://www.uu.se/en/contact-and-organisation/staff?query=N6-1494)
 - [vCard](https://www.uu.se/appresource/4.58b4b52318eeff6cc4cefa1/12.58b4b52318eeff6cc4c96d/vcard?query=N6-1494_1)
 
