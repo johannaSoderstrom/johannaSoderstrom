@@ -16,7 +16,7 @@ nav = [
     { "Working Papers" = "publications/working_papers.md" },
     { "Non-peer reviewed publications" = "publications/non_peer_reviewed_publications.md" },
   ] },
-  { "Projects" = "current_projects.md" },
+  { "Past and current projects" = "current_projects.md" },
 ]
 
 [project.theme]
