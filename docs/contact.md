@@ -2,7 +2,7 @@
 
 ![Johanna Söderström](https://www.uu.se/images/200.5c92f2ac195d2427ab97bb5/1743078118893/N6-1494.jpg){ .portrait }
 
-**Johanna Söderström**, PhD, docent, Senior Lecturer/Associate Professor
+**Johanna Söderström**, PhD, docent, Associate Professor/Senior Lecturer in political science
 
 Department of Government, Uppsala University
 
@@ -14,6 +14,7 @@ Department of Government, Uppsala University
 ## Online
 
 - ORCID: [0000-0003-3210-8609](https://orcid.org/0000-0003-3210-8609)
+- Bluesky: [@jsoderstrom.bsky.social](https://bsky.app/profile/jsoderstrom.bsky.social)
 - X/Twitter: [@js_polsci](https://twitter.com/js_polsci)
 - [Google Scholar](https://scholar.google.com/citations?user=lIR55wsAAAAJ&hl=en&oi=ao)
 - [Academia.edu](https://uppsala.academia.edu/JohannaS%C3%B6derstr%C3%B6m)

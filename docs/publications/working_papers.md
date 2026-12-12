@@ -12,4 +12,5 @@
 
 ## Work in progress
 
-- Söderström, J. 2020. *Imagining peace in letters to the editor – Namibia's trajectory from 1985 to 2004.*
+- Söderström, J. *Post-war generations in Namibia: imagining peace and role identities.* Presented at the PRIS biannual conference, Gothenburg, November 2024.
+- Söderström, J. *Imagining peace in letters to the editor – Namibia's trajectory from 1985 to 2004.* Presented at the ISA Annual Convention, April 2021.
