@@ -3,6 +3,15 @@
 See also: [Working Papers](working_papers.md) and
 [Non-peer reviewed publications](non_peer_reviewed_publications.md).
 
+1. Söderström, Johanna, M. Holdo, L. Junman & R. J. C. Bilderbeek. 2026. "The affective paradox in populist online communities: Emotional capital and emotional liability." *International Journal of Comparative Sociology*. <https://doi.org/10.1177/00207152261484401>
+1. Mårtensson, M. & Johanna Söderström. 2026. "How Does Supervision Shape Student Thesis Outcomes?" *Journal of Political Science Education*, 1–18. <https://doi.org/10.1080/15512169.2024.2446940>
+1. Söderström, Johanna. 2026. "Utredning om studenters närvaro i undervisningen." Report.
+1. Mårtensson, M. & Johanna Söderström. 2025. "Towards evidence-based supervision?" Report.
+1. Bendfeldt & Johanna Söderström. 2025. "Fair division of labor?" Report.
+1. Söderström, Johanna, M. Holdo & L. Junman. 2025. "Uncomfortable interviews: A research journey of discomfort and how to make the most of it." *Qualitative Research*, 1041–1061. <https://doi.org/10.1177/14687941241297344>
+1. Åkebo, Malin, Anna Jarstad & Johanna Söderström. 2025. "Reply to The Jervis Forum Roundtable 17-11 on Jarstad, Söderström & Åkebo, eds., *Relational Peace Practices*."
+1. Söderström, Johanna & Lise Rakner. 2024. "Imagined solidarity around tax practices: a two-dimensional framework based on motivating logic and group boundaries." *Journal of Modern African Studies*, 153–173. <https://doi.org/10.1017/s0022278x24000375>
+1. Pellerin, C. & Johanna Söderström. 2023. "'Render unto Caesar…': Making sense of tax non-compliance among small business owners in Addis Ababa, Ethiopia." *Journal of Eastern African Studies*, 395–414. <https://doi.org/10.1080/17531055.2023.2193780>
 1. Boulanger Martel, Simon Pierre, Anna Jarstad, Elisabeth Olivius, Johanna Söderström, Marie-Joëlle Zahar & Malin Åkebo. 2024. "Peace with Adjectives: Conceptual Fragmentation or Conceptual Innovation?" *International Studies Review* 26(2): 1–23. <https://doi.org/10.1093/isr/viae014>
 2. Söderström, Johanna. 2023. "Relational Peace among Elites in Cambodia? Domination, Distrust and Dependency." In A. Jarstad, J. Söderström & M. Åkebo (eds.), *Relational Peace Practices*, chapter 2, pp. 51–73. Manchester: Manchester University Press. <https://doi.org/10.7765/9781526168979.00009>
 3. Jarstad, Anna, Johanna Söderström & Malin Åkebo (eds.). 2023. *Relational Peace Practices*. Manchester: Manchester University Press. <https://doi.org/10.7765/9781526168979>

@@ -2,9 +2,9 @@
 
 <p class="tagline">Researcher with a focus on post-war politics</p>
 
-![Johanna Söderström](https://soderstromblog.wordpress.com/wp-content/uploads/2020/11/x9a6170.jpg){ .portrait }
+![Johanna Söderström](https://www.uu.se/images/200.5c92f2ac195d2427ab97bb5/1743078118893/N6-1494.jpg){ .portrait }
 
-I am a Senior Lecturer at the Department of Government, Uppsala University.
+I am a Senior Lecturer/Associate Professor at the Department of Government, Uppsala University.
 My research focuses on post-war politics: how armed groups turn into political
 parties, and how their former members mobilize politically.
 
@@ -22,6 +22,10 @@ long-term conditions of peace, including relational peace
 [Friends, Fellows and Foes](https://doi.org/10.1093/isr/viaa033) and the
 edited volume
 [Relational Peace Practices](https://www.manchesterhive.com/display/9781526168979/9781526168979.xml)).
+More recently, I study mobilization among far-right online activists
+([The affective paradox in populist online communities](https://doi.org/10.1177/00207152261484401))
+and thesis supervision in higher education
+([How Does Supervision Shape Student Thesis Outcomes?](https://doi.org/10.1080/15512169.2024.2446940)).
 Earlier work studied DDR programs and ex-combatants in Liberia, and the
 intersection of democratization, peacebuilding and statebuilding.
 
@@ -46,4 +50,4 @@ intersection of democratization, peacebuilding and statebuilding.
 - 2004: BA in political science, Uppsala University
 - 2000: IB diploma, Waterford Kamhlaba United World College of Southern Africa
 
-[Download CV (PDF)](https://soderstromblog.wordpress.com/wp-content/uploads/2022/08/vita.j_soderstrom.academic.pdf)
+[Download CV (PDF)](https://www.uu.se/download/18.5f8770f2195b257fd02237a3/1742860412997/N6-1494.pdf)

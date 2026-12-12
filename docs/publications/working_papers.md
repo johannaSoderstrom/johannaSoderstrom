@@ -12,8 +12,4 @@
 
 ## Work in progress
 
-- Söderström, J. & Rakner, L. *Imagining Solidarity around Taxation in Namibia: Generalized or Personal, Calculative or Affective?*
 - Söderström, J. 2020. *Imagining peace in letters to the editor – Namibia's trajectory from 1985 to 2004.*
-- Pellerin, C. & Söderström, J. *"Render unto Caesar the things that are Caesar's and unto God the things that are God's"? Making Sense of Tax Non-Compliance in Ethiopia.* (RnR)
-- Holdo, M. & Söderström, J. *Rage and Rationality in the Far Right – Emotions as Capital and Liability.*
-- Mårtensson, M. & Söderström, J. *A survey study of supervisory styles and student thesis outcomes at Uppsala University.*
