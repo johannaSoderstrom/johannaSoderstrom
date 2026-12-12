@@ -2,7 +2,7 @@
 
 <p class="tagline">Researcher with a focus on post-war politics</p>
 
-![Johanna Söderström](images/portrait_bookshelf.jpg){ .portrait }
+![Johanna Söderström](images/portrait_home.jpg){ .portrait }
 
 I am an Associate Professor/Senior Lecturer in political science at the
 Department of Government, Uppsala University.
