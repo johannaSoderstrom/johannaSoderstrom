@@ -1,7 +1,5 @@
 # Publications
 
-![Johanna Söderström](../images/portrait_indoor.jpg){ .portrait }
-
 See also: [Working Papers](working_papers.md) and
 [Non-peer reviewed publications](non_peer_reviewed_publications.md).
 
