@@ -1,0 +1,54 @@
+/* Approximates the original WordPress.com blog: pale blue-grey page (#dfedf1),
+   white content card, dark header, serif headings. */
+:root {
+  --md-primary-fg-color: #2c3e50;
+  --md-primary-fg-color--light: #3d566e;
+  --md-primary-fg-color--dark: #1f2d3a;
+  --md-accent-fg-color: #2a7ab0;
+  --md-typeset-a-color: #2a7ab0;
+}
+
+body,
+.md-main {
+  background-color: #dfedf1;
+}
+
+.md-main__inner {
+  margin-top: 1.5rem;
+}
+
+.md-content {
+  background: #ffffff;
+  border-radius: 4px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+  margin-bottom: 2rem;
+}
+
+.md-typeset h1,
+.md-typeset h2,
+.md-typeset h3 {
+  font-family: Georgia, "Times New Roman", serif;
+  color: #2c3e50;
+  font-weight: 400;
+}
+
+.md-header__title {
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+.tagline {
+  font-style: italic;
+  color: #5a6b78;
+  margin-top: -0.8rem;
+}
+
+.portrait {
+  float: right;
+  width: 220px;
+  margin: 0 0 1rem 1.5rem;
+  border-radius: 4px;
+}
+
+.md-typeset ol li {
+  margin-bottom: 0.6em;
+}

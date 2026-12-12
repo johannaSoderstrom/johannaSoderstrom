@@ -1,0 +1,40 @@
+[project]
+site_name = "Johanna Söderström"
+site_description = "Researcher with a focus on post-war politics"
+site_url = "https://richelbilderbeek.github.io/test_soederstroem/"
+repo_url = "https://github.com/richelbilderbeek/test_soederstroem"
+docs_dir = "docs"
+site_dir = "site"
+copyright = "Johanna Söderström"
+extra_css = ["stylesheets/extra.css"]
+
+nav = [
+  { "Home" = "index.md" },
+  { "Contact" = "contact.md" },
+  { "Publications" = [
+    "publications/index.md",
+    { "Working Papers" = "publications/working_papers.md" },
+    { "Non-peer reviewed publications" = "publications/non_peer_reviewed_publications.md" },
+  ] },
+  { "Projects" = "current_projects.md" },
+]
+
+[project.theme]
+language = "en"
+font = { text = "Lato", code = "Roboto Mono" }
+features = [
+  "navigation.tabs",
+  "navigation.indexes",
+  "navigation.top",
+  "toc.integrate",
+]
+
+[[project.theme.palette]]
+scheme = "default"
+primary = "custom"
+accent = "custom"
+
+[project.markdown_extensions.attr_list]
+[project.markdown_extensions.md_in_html]
+[project.markdown_extensions.toc]
+permalink = false
