@@ -1,4 +1,4 @@
-# Past and current projects
+# Research projects
 
 ![Johanna Söderström](images/portrait_wallpaper.jpg){ .portrait }
 

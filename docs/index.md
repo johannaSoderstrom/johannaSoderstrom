@@ -29,7 +29,7 @@ and thesis supervision in higher education
 Earlier work studied DDR programs and ex-combatants in Liberia, and the
 synergies between peacebuilding and democratization.
 
-## Past and current projects
+## Research projects
 
 - [The Everyday Practice of Paying Taxes in Sub-Saharan Africa](current_projects.md#the-everyday-practice-of-paying-taxes-in-sub-saharan-africa)
 - [Living Peace and Elite Legacy: Comparative Life Histories of Peacemakers](current_projects.md#living-peace-and-elite-legacy-comparative-life-histories-of-peacemakers)
