@@ -58,15 +58,28 @@ synergies between peacebuilding and democratization.
 - Chair, Working Group for Equal Opportunities, Faculty of Social Sciences (2023–present)
 - Chair, Minor Field Study Committee within the Humanities and Social Sciences (2024–present)
 - Member of the Open Science Community Uppsala (2022–present)
-- Member of the research network [Varieties of Peace](https://www.varietiesofpeace.net/) and steering member of the Politics After War Network
+- Member of the research network [Varieties of Peace](https://www.varietiesofpeace.net/)
 
 ## Teaching and supervision
 
 I convene the bachelor thesis course and the master's course in qualitative
 methods, and have taught on peace, war and democratization, governance and the
-state, development policy and research methods. I was head of subject for
-Development Studies in 2022–2023, and was nominated for the bachelor students'
-best teacher award (Uppsala Politicesstuderandes Pedagogikpris) in 2014.
+state, development policy and research methods.
 I supervise doctoral students as well as bachelor and master theses.
+
+I also research supervision itself and have led several projects that
+scrutinize how teaching is organized and how it works:
+
+- how thesis supervision shapes student outcomes
+  ([Towards Evidence-Based Supervision?](http://urn.kb.se/resolve?urn=urn:nbn:se:uu:diva-554042),
+  [How does supervision shape student thesis outcomes?](https://doi.org/10.1080/15512169.2024.2446940))
+- who gets access to prestigious teaching, and how to divide teaching fairly
+  and transparently
+  ([Fair Division of Labor?](http://urn.kb.se/resolve?urn=urn:nbn:se:uu:diva-554043))
+- student attendance in teaching
+  (*Utredning om studenters närvaro i undervisningen*, 2026)
+- the quality of political science education at Karlstad University,
+  Linnaeus University and Mid Sweden University, as an external reviewer
+  in the Treklövern evaluation (2025–2026)
 
 [Download CV (PDF)](https://www.uu.se/download/18.5f8770f2195b257fd02237a3/1742860412997/N6-1494.pdf)
