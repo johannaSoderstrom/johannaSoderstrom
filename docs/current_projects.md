@@ -1,5 +1,7 @@
 # Projects
 
+![Johanna Söderström](images/portrait_wallpaper.jpg){ .portrait }
+
 ## The Everyday Practice of Paying Taxes in Sub-Saharan Africa
 
 Funded by the Swedish Research Council (grant 2016-05607), main applicant.

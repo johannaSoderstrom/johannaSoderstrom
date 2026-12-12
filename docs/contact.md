@@ -1,6 +1,6 @@
 # Contact
 
-![Johanna Söderström](https://www.uu.se/images/200.5c92f2ac195d2427ab97bb5/1743078118893/N6-1494.jpg){ .portrait }
+![Johanna Söderström](images/portrait_white.jpg){ .portrait }
 
 **Johanna Söderström**, PhD, docent, Associate Professor/Senior Lecturer in political science
 
