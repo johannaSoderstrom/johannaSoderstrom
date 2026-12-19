@@ -1,10 +1,10 @@
-# test_soederstroem
+# johannaSoderstrom
 
 Zensical website copying the content and style of
 <https://soderstromblog.wordpress.com/>.
 
 Deployed to GitHub Pages by GitHub Actions on every push to `main`:
-<https://richelbilderbeek.github.io/test_soederstroem/>
+<https://johannasoderstrom.github.io/johannaSoderstrom/>
 
 Build locally:
 

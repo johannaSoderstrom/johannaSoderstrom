@@ -1,8 +1,8 @@
 [project]
 site_name = "Johanna Söderström"
 site_description = "Senior Lecturer in political science at the Department of Government, Uppsala University, with a focus on post-war politics"
-site_url = "https://richelbilderbeek.github.io/test_soederstroem/"
-repo_url = "https://github.com/richelbilderbeek/test_soederstroem"
+site_url = "https://johannasoderstrom.github.io/johannaSoderstrom/"
+repo_url = "https://github.com/johannaSoderstrom/johannaSoderstrom"
 docs_dir = "docs"
 site_dir = "site"
 copyright = "Johanna Söderström"
