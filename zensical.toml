@@ -17,9 +17,11 @@ nav = [
     { "Non-peer reviewed publications" = "publications/non_peer_reviewed_publications.md" },
   ] },
   { "Past and current projects" = "current_projects.md" },
+  { "På svenska" = "pa_svenska.md" },
 ]
 
 [project.theme]
+custom_dir = "overrides"
 language = "en"
 font = { text = "Lato", code = "Roboto Mono" }
 features = [

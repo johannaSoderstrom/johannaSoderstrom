@@ -106,3 +106,29 @@ body,
   content: none;
   display: none;
 }
+
+/* Open access label */
+.md-typeset a.open-access,
+.md-typeset span.open-access {
+  display: inline-block;
+  font-size: 0.75em;
+  font-weight: 600;
+  line-height: 1.4;
+  padding: 0 0.5em;
+  margin-left: 0.3em;
+  border-radius: 1em;
+  background-color: #e8f4ea;
+  color: #2e7d32;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.md-typeset a.open-access:hover {
+  background-color: #2e7d32;
+  color: #ffffff;
+}
+
+.md-typeset .open-access .twemoji svg {
+  width: 0.9em;
+  max-height: 0.9em;
+}
