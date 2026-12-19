@@ -5,8 +5,8 @@
 **Johanna Söderström** är docent och universitetslektor i statskunskap vid
 Statsvetenskapliga institutionen, Uppsala universitet.
 
-Hennes forskning handlar om politik efter krig: hur väpnade grupper blir
-politiska partier och hur tidigare kombattanter och veteraner engagerar sig
+Hennes forskning handlar om politik efter krig: hur samhällen bygger fred,
+samt hur tidigare kombattanter och veteraner engagerar sig
 politiskt. I boken
 [*Living Politics After War*](https://doi.org/10.7765/9781526144904) (2020)
 jämför hon veteraner och f.d. kombattanter i Colombia, Namibia och USA.
