@@ -2,7 +2,7 @@
 
 ![Johanna Söderström](images/portrait_white.jpg){ .portrait }
 
-**Johanna Söderström**, PhD, docent, Associate Professor/Senior Lecturer in political science
+**Johanna Söderström**, PhD, Associate Professor (docent), Senior Lecturer in political science
 
 Department of Government, Uppsala University
 
