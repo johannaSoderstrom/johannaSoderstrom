@@ -73,6 +73,8 @@ body,
 }
 
 .md-typeset .contact-list ul li {
+  list-style: none;
+  list-style-type: none;
   margin-left: 0;
   margin-bottom: 0.5em;
 }
@@ -98,3 +100,9 @@ body,
 .icon-figshare { color: #556472; }
 .icon-github { color: #181717; }
 .icon-uu { color: #990000; }
+
+.md-typeset .contact-list ul li::marker,
+.md-typeset .contact-list ul li::before {
+  content: none;
+  display: none;
+}
