@@ -32,5 +32,9 @@ Department of Government, Uppsala University
 
 </div>
 
-![Uppsala University](https://i0.wp.com/soderstromblog.wordpress.com/wp-content/uploads/2016/04/uu_logo.png?w=238&h=238&crop=1&ssl=1){ width="120" }
-![Varieties of Peace](https://i0.wp.com/soderstromblog.wordpress.com/wp-content/uploads/2016/04/varieties-of-peace-logo-vc3a4nsterstc3a4lld-e1664371951726.png?w=714&h=238&ssl=1){ width="360" }
+<div class="logo-row" markdown>
+
+[![Uppsala University](images/logo_uppsala_university.png)](https://www.uu.se/en)
+[![Varieties of Peace](images/logo_varieties_of_peace.png)](https://www.varietiesofpeace.net/)
+
+</div>
