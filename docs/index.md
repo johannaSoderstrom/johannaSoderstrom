@@ -55,7 +55,7 @@ synergies between peacebuilding and democratization.
 - Board member, Faculty Board of Social Sciences, Uppsala University (2026–present)
 - Chair, Working Group for Equal Opportunities, Faculty of Social Sciences (2023–present)
 - Chair, Minor Field Study Committee within the Humanities and Social Sciences (2024–present)
-- Member of the Open Science Community Uppsala (2022–present)
+- Member of the [Open Science Community Uppsala](https://open-science-community-uppsala.github.io/open_science_community_uppsala/) (2022–present)
 - Member of the research network [Varieties of Peace](https://www.varietiesofpeace.net/)
 
 ## Teaching and supervision
