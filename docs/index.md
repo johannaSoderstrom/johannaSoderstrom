@@ -77,7 +77,8 @@ scrutinize how teaching is organized and how it works:
   and transparently
   ([Fair Division of Labor?](http://urn.kb.se/resolve?urn=urn:nbn:se:uu:diva-554043))
 - student attendance in teaching
-  (*Utredning om studenters närvaro i undervisningen*, 2026)
+  (*Utredning om studenters närvaro i undervisningen*, 2026;
+  [survey data](https://doi.org/10.6084/m9.figshare.33405400))
 - the quality of political science education at Karlstad University,
   Linnaeus University and Mid Sweden University, as an external reviewer
   in the Treklövern evaluation (2025–2026)

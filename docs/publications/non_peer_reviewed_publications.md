@@ -2,7 +2,7 @@
 
 ## Reports
 
-- Söderström, Johanna. 2026. "Utredning om studenters närvaro i undervisningen." Uppsala University, Dnr SAMFAK 2025/133.
+- Söderström, Johanna. 2026. "Utredning om studenters närvaro i undervisningen." Uppsala University, Dnr SAMFAK 2025/133. [Survey data](https://doi.org/10.6084/m9.figshare.33405400)
 - Kristianssen, Ann-Catrin, Johanna Söderström, Magnus Hagevi, Gertrud Alirani, Malin Rönnblom, Thomas Larue, Mira Jakobsson, Alva Kling & Fabian Grönvik. 2026. "Bedömargruppens rapport för Linnéuniversitetet, Treklöverutvärdering kluster 2." Treklövern, Linnéuniversitetet. Dnr LNU-2026/2284.
 - Kristianssen, Ann-Catrin, Johanna Söderström, Magnus Hagevi, Gertrud Alirani, Malin Rönnblom, Thomas Larue, Mira Jakobsson, Alva Kling & Fabian Grönvik. 2026. "Bedömargruppens rapport för Mittuniversitetet, Treklöverutvärdering kluster 2." Treklövern, Mittuniversitetet.
 - Kristianssen, Ann-Catrin, Johanna Söderström, Magnus Hagevi, Gertrud Alirani, Malin Rönnblom, Thomas Larue, Mira Jakobsson, Alva Kling & Fabian Grönvik. 2026. "Bedömargruppens rapport för Karlstads universitet, Treklöverutvärdering kluster 2." Treklövern, Karlstads universitet. Dnr HS 2025/490.
