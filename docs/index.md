@@ -81,4 +81,4 @@ scrutinize how teaching is organized and how it works:
   Linnaeus University and Mid Sweden University, as an external reviewer
   in the Treklövern evaluation (2025–2026)
 
-[Download CV (PDF)](https://www.uu.se/download/18.5f8770f2195b257fd02237a3/1742860412997/N6-1494.pdf)
+[Download CV (PDF)](cv_johanna_soederstroem.pdf)

@@ -34,5 +34,7 @@ och i rapporter om handledning och om fördelningen av undervisning.
 - Besöksadress: Atterbomska huset, Valvgatan 4, 753 10 Uppsala
 - Postadress: Box 514, 751 20 Uppsala
 
+[Ladda ner CV (PDF, på engelska)](cv_johanna_soederstroem.pdf)
+
 Övriga sidor på webbplatsen är på engelska. Se [Publications](publications/index.md)
 för publikationer och [Contact](contact.md) för fler kontaktvägar.
