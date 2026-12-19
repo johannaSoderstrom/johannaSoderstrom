@@ -64,3 +64,37 @@ body,
 .md-typeset ol li {
   margin-bottom: 0.6em;
 }
+
+/* Contact lists with logos */
+.md-typeset .contact-list ul {
+  list-style: none;
+  margin-left: 0;
+  padding-left: 0;
+}
+
+.md-typeset .contact-list ul li {
+  margin-left: 0;
+  margin-bottom: 0.5em;
+}
+
+.md-typeset .contact-list .twemoji {
+  width: 1.4em;
+  margin-right: 0.5em;
+  text-align: center;
+}
+
+.md-typeset .contact-list .twemoji svg {
+  width: 1.2em;
+  max-height: 1.2em;
+}
+
+.icon-mail, .icon-phone, .icon-address, .icon-vcard { color: #2c3e50; }
+.icon-orcid { color: #a6ce39; }
+.icon-bluesky { color: #1185fe; }
+.icon-x { color: #000000; }
+.icon-scholar { color: #4285f4; }
+.icon-academia { color: #41454a; }
+.icon-researchgate { color: #00ccbb; }
+.icon-figshare { color: #556472; }
+.icon-github { color: #181717; }
+.icon-uu { color: #990000; }
