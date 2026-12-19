@@ -36,5 +36,6 @@ Department of Government, Uppsala University
 
 [![Uppsala University](images/logo_uppsala_university.png)](https://www.uu.se/en)
 [![Varieties of Peace](images/logo_varieties_of_peace.png)](https://www.varietiesofpeace.net/)
+[![Open Science Community Uppsala](images/logo_open_science_community_uppsala.png){ .logo-wide }](https://open-science-community-uppsala.github.io/open_science_community_uppsala/)
 
 </div>
