@@ -1,13 +1,11 @@
 # About me
 
-<p class="tagline">Researcher with a focus on post-war politics</p>
+<p class="tagline">Senior Lecturer in political science at the Department of Government, Uppsala University, with a focus on post-war politics</p>
 
 ![Johanna Söderström](images/portrait_home.jpg){ .portrait }
 
-I am an Associate Professor/Senior Lecturer in political science at the
-Department of Government, Uppsala University.
-My research focuses on post-war politics: how armed groups turn into political
-parties, and how their former members mobilize politically.
+I study how armed groups turn into political parties, and how their former
+members mobilize politically.
 
 My book [Living Politics after War](publications/index.md)
 ([video about the book](https://youtu.be/1IF4RdVlFto)) compares what happens
